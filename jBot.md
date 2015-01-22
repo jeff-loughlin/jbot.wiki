@@ -2,10 +2,10 @@ jBot is a robotic platform using an arduino for low-level motor and sensor contr
 
 This is in its very early stages, and the code is currently a mess, but the main architecture is in place and should be usable as a starting point.  The controller uses a subsumption architecture, whereby lower priority tasks are overridden (subsumed) by higher priority tasks.  The architecture supports the following tasks (in priority order:
 
-Manual control
-Avoid obstacles
-Steer to heading
-Steer to geographic (GPS) coordinates
+* Manual control
+* Avoid obstacles
+* Steer to heading
+* Steer to geographic (GPS) coordinates
 
 Manual control is fully implemented and works well - you can control the robot remotely while viewing the camera via a web browser.  Full forward/reverse/speed/left/right is supported, as well as direct control of the pan/tilt servos for the camera allowing you to drive the robot from a desktop browser while controlling the postion of the camera.
 
