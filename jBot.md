@@ -7,7 +7,7 @@ This is in its very early stages, and the code is currently a mess, but the main
 * Steer to heading
 * Steer to geographic (GPS) coordinates
 
-Manual control is fully implemented and works well - you can control the robot remotely while viewing the camera via a web browser.  Full forward/reverse/speed/left/right is supported, as well as direct control of the pan/tilt servos for the camera allowing you to drive the robot from a desktop browser while controlling the postion of the camera.
+Manual control is fully implemented and works well - you can control the robot remotely while viewing the camera via a web browser.  Full forward/reverse/speed/left/right is supported, as well as direct control of the pan/tilt servos for the camera, allowing you to drive the robot from a desktop browser while controlling the postion of the camera.
 
 Obstacle avoidance has not been implemented yet, but there is placeholder code for it in the architecture
 
