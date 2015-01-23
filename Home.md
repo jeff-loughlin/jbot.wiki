@@ -16,5 +16,12 @@ The "Follow heading" functionality is implemented via magnetometer readings sent
 The "Drive to geographic (GPS) coordinates" functionality is not fully implemented, but the basic architecture is in place.  The Pi gets the robot's current location via a GPS attached to the arduino.  Using the current location, it will calculate the required heading to reach the target location and then use the "Follow heading" functionality to maintain a course to the target location.  As the current location changes, the target heading is continuously updated, and the robot will continue on the calculated course until it reaches the destination coordinates.  This is not implemented yet, but the idea is to supply an input file containing a series of waypoints.  The robot will drive to each waypoint, avoiding obstacles along the way, while the operator observes its progress remotely from a web browser via the onboard camera.  The operator can override the autonomous control at any time in case the robot gets stuck.
 
 
-NOTE: This project makes use of Brett Beauregard's excellent [Arduino PID library](http://playground.arduino.cc/Code/PIDLibrary) for the PID controllers.  This library was intended for use on the Arduino, but with very little modification I'm using it instead on the Raspberry Pi side to set the motor speeds (which then get sent over to the arduino to control the motors).  I just wanted to give him proper credit for his contribution since I'm using his library in a way not exactly as intended - in the spirit of open source, I don't think he'll mind.  Other Arduino libraries are also used on the Arduino, but they are used in their intended way.
+NOTE: This project makes use of Brett Beauregard's excellent [Arduino PID library](http://playground.arduino.cc/Code/PIDLibrary) for the PID controllers.  This library was intended for use on the Arduino, but with very little modification I'm using it instead on the Raspberry Pi side to set the motor speeds (which then get sent over to the arduino to control the motors).  I just wanted to give him proper credit for his contribution since I'm using his library in a way not exactly as intended - in the spirit of open source, I don't think he'll mind.  The following Arduino libraries are also used in this project:
+
+* [Wire](http://arduino.cc/en/reference/wire) - I2C library
+* [HMC5883L](http://www.loveelectronics.co.uk/Tutorials/8/hmc5883l-tutorial-and-arduino-library)HMC5883L - Magnetometer sensor library
+* [Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor) - Adafruit Sensor framework
+* [Adafruit_ADXL345](https://github.com/adafruit/Adafruit_ADXL345) - Accelerometer sensor library
+* [Adafruit_L3GD20](https://github.com/adafruit/Adafruit_L3GD20_U) - Gyro sensor library
+
 
